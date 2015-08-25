@@ -48,10 +48,36 @@ Are you sure you want to continue connecting (yes/no)?
 ```
 Dann gebt "yes" ein und bestätigt mit Enter.
 
-Wenn jetzt alles geklappt hat, solltet ihr folgendes sehen:
+Wenn jetzt alles geklappt hat, solltet ihr Folgendes sehen:
 ```
 Hi username! You've successfully authenticated, but GitHub does not
 provide shell access.
 ```
 
 Falls ihr etwas anderes seht, fragt einen Tutor oder Sitznachbarn.
+
+
+## 3. Repository forken
+Nun müsst ihr euch eine private Kopie des Projekt-Repositories anlegen. Dafür besucht ihr die Seite eures Repositories auf GitHub und klickt oben rechts auf "Fork". Nach wenigen Momenten solltet ihr zu eurem Fork weitergeleitet werden.
+
+Unterscheidet immer zwischen dem Original-Repo (`github.com/OsnaCS/projektname`) und eurem Fork (`github.com/WilliWacker/projektname`).
+
+## 4. Klonen und remotes anpassen
+Jetzt ist es an der Zeit euren Fork zu `clone`n, also auf euren PC zu laden. Um das zu tun, braucht ihr die Clone-URL eures Forks. Die findet ihr auf der Seite eures Repositories unten rechts. Dort sollte "SSH clone url" mit einer URL stehen. Falls dort "HTTPS clone URL" steht, fragt einen Tutor oder Sitznachbarn. Die SSH-URL kopiert ihr jetzt in die Zwischenablage.
+
+Arbeitet bitte nur im `/local` Verzeichnis und nicht in eurem Heimatsverzeichnis. Führt dazu folgendes aus (ersetzt die URL durch eure gültige):
+``` bash
+$ cd /local
+$ git clone git@github.com:WilliWacker/projektname.git
+```
+Nach kurzer Zeit ist jetzt ein Ordner `projektname` entstanden, in dem sich schon die Dateien aus eurem Repository befinden sollten.
+
+Nun müssen wir noch das Original Repository als `remote` hinzufügen. Ein `remote` in git ist quasi eine Quelle/ein Server, von dem man Updates erhalten (pull) und schieben (push) kann. Ein Remote besteht vereinfacht gesagt aus einem Namen und einer URL. Wir brauchen zwei Remotes:
+- `origin`: Euer Fork auf GitHub
+- `upstream`: Das originale Repository auf Github
+
+`origin` wurde automatisch beim clonen angelegt. Wir müssen also nur noch `upstream` hinzufügen. Dazu müsst ihr die clone-URL eures originalen Repositories wie oben beschrieben herausfinden. Diese URL kann diesmal aber auch eine HTTPS clone url sein. Mit dieser URL fügt ihr aus:
+``` bash
+$ git remote add upstream git@github.com:OsnaCS/projektname.git
+```
+Danach sollte der Befehl `git remote` die beiden korrekten Remotes anzeigen und auch der Befehl `git fetch upstream` sollte funktionieren. 
