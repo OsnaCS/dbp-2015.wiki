@@ -83,7 +83,7 @@ $ git remote add upstream git@github.com:OsnaCS/projektname.git
 Danach sollte der Befehl `git remote` die beiden korrekten Remotes anzeigen und auch der Befehl `git fetch upstream` sollte funktionieren. 
 
 
-## 4. Test Pull Request erstellen
+## 5. Test Pull Request erstellen
 Zuletzt testen wir mal den Standard-Workflow für die nächsten Wochen. Dazu sollt ihr Folgendes tun:
 - Wechselt in den `dev` branch (dort oder in einem feature-branch werdet ihr hauptsächlich arbeiten -- niemals auf `master`!)
 - Legt dort eine Datei an, die nach eurem Nachnamen benannt ist
