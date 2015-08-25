@@ -81,3 +81,21 @@ Nun müssen wir noch das Original Repository als `remote` hinzufügen. Ein `remo
 $ git remote add upstream git@github.com:OsnaCS/projektname.git
 ```
 Danach sollte der Befehl `git remote` die beiden korrekten Remotes anzeigen und auch der Befehl `git fetch upstream` sollte funktionieren. 
+
+
+## 4. Test Pull Request erstellen
+Zuletzt testen wir mal den Standard-Workflow für die nächsten Wochen. Dazu sollt ihr Folgendes tun:
+- Wechselt in den `dev` branch (dort oder in einem feature-branch werdet ihr hauptsächlich arbeiten -- niemals auf `master`!)
+- Legt dort eine Datei an, die nach eurem Nachnamen benannt ist
+- Fügt diese Datei hinzu
+- Erstellt einen Commit
+- Push't diesen commit auf euren privaten Fork
+- Erstellt auf Github einen Pull Request (PR):
+  - Von eurem branch `dev` ...
+  - ... zu dem originalen branch `git-tutorial`
+- Bearbeitet die von euch erstellte Datei und schreibt "hallo" hinein
+- Fügt die Datei wieder hinzu und commit'et 
+- Push't eure Änderung wieder zu eurem privaten Fork
+- Auf der Seite eures PR's sollte jetzt ein weiterer commit angezeigt werden
+- Wartet darauf (oder sagt einem Tutor Bescheid), bis euer PR gemerged wurde
+- Sobald ein paar andere PR's schon gemerged wurden, holt euch die Änderungen (die Dateien der anderen Studenten) von dem originalen Repository (`upstream`)
