@@ -3,10 +3,11 @@
 #### Einführungen:
 - [[Git-&-GitHub-Tutorial]]
 
-#### Quick References:
+#### Quick References und Tutorials:
 - [[Sublime Text]]
 - [[vim]]
 - [[git]]
 
 #### Dateien:
-- [Präsentation Git Einführung (soon)]()
+- [Präsentation Git Einführung (mit Animationen)](https://myshare.uni-osnabrueck.de/f/cdcc08954e/?raw=1)
+- [Präsentation Git Einführung (ohne Animationen)](https://myshare.uni-osnabrueck.de/f/14da0d0ead/?raw=1)
