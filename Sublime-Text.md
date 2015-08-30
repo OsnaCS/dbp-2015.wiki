@@ -34,11 +34,33 @@ Installiert das Paket `Rust`. Wenn ihr jetzt `.rs` Dateien öffnet, sollte der C
 Zwar nicht ganz so wichtig, aber das Paket `TOML` gibt euch Syntax-Highlighting für `.toml` Dateien.
 
 #### `RustAutoComplete`
-...
+Das Paket `RustAutoComplete` nutzt die Software `Racer`, um euch intelligente Autovervollständigungen anzubieten. Es ist noch nicht ganz sicher, wann `Racer` auf den CIP PCs installiert ist. Daher installiert einfach das Paket in Sublime und wartet ab.
 
 ## Extra-Vorbereitung für Ruby Gruppen
 ...
 
 
 # Shortcut Cheat Sheet
-...
+Sublime versteht viele Shortcuts, um schnelles Arbeiten zu ermöglichen. Es ist nicht zwingend nötig, die Shortcuts zu kennen. Um aber nach einiger Zeit seine Produktivität zu erhöhen, empfiehlt es sich, wenigstens die Wichtigsten zu beherrschen. 
+
+Standard-Shortcuts, wie:
+- `Strg` + `s`: Datei speichern
+- `Strg` + `a`: Alles auswählen
+- `Strg` + `c`: Auswahl kopieren (falls nichts ausgewählt: Zeile kopieren)
+- `Strg` + `f`: Suchen (`Strg` + `h`: Suchen und ersetzen)
+- `Strg` + `Tab`: Zwischen zuletzt benutzen Tabs wechseln
+- `Strg` + `PageUp`/`PageDown`: Zwischen Tabs in Reihenfolge wechseln
+
+Aber auch:
+- `Strg` + `Shift` + `p`: Kommando Panel öffnen
+- `Strg` + `p`: Öffne eine Datei im Projekt (fuzzy matching, ungefährer Dateiname reicht)
+- `Strg` + `r`: Gehe zu Symbol (wie z.B. Funktion)
+- `Strg` + `g`: Gehe zu Zeile
+
+Und:
+- `Strg` + `Shift` + `k`: Zeile löschen
+- `Strg` + `Shift` + `ArrowUp`/`ArrowDown`: Zeile mit der darüber/darunter vertauschen
+- `Strg` + `Enter`: Zeile nach der aktuellen einfügen
+- `Strg` + `Shift` + `Enter`: Zeile vor der aktuellen einfügen
+
+Mehr Info z.B. (hier)[https://gist.github.com/eteanga/1736542]
