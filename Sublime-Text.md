@@ -41,7 +41,7 @@ Das Paket `RustAutoComplete` nutzt die Software `Racer`, um euch intelligente Au
 
 
 # Shortcut Cheat Sheet
-Sublime versteht viele Shortcuts, um schnelles Arbeiten zu ermöglichen. Es ist nicht zwingend nötig, die Shortcuts zu kennen. Um aber nach einiger Zeit seine Produktivität zu erhöhen, empfiehlt es sich, wenigstens die Wichtigsten zu beherrschen. 
+Sublime versteht viele Shortcuts, um schnelles Arbeiten zu ermöglichen. Es ist nicht zwingend nötig, alle Shortcuts zu kennen. Um aber nach einiger Zeit seine Produktivität zu steigern, empfiehlt es sich, wenigstens die Wichtigsten zu beherrschen. 
 
 Standard-Shortcuts, wie:
 - `Strg` + `s`: Datei speichern
@@ -63,4 +63,4 @@ Und:
 - `Strg` + `Enter`: Zeile nach der aktuellen einfügen
 - `Strg` + `Shift` + `Enter`: Zeile vor der aktuellen einfügen
 
-Mehr Info z.B. (hier)[https://gist.github.com/eteanga/1736542]
+Mehr Info z.B. [hier](https://gist.github.com/eteanga/1736542)
