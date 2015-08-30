@@ -1,6 +1,6 @@
 Diese Seite soll einen kurzen Überblick über die Funktionalitäten von Sublime Text geben. Außerdem wird hier beschrieben, wie man sich einfach wichtige Plugins runterladen kann.
 
-## Vorbereitung
+# Vorbereitung
 ### 1. Package Control installieren
 Geht auf https://packagecontrol.io/installation und kopiert den Python Code auf der linken Seite (im Tab für Sublime Text 3, `import ... write(by)`) in die Zwischenablage. Öffnet nun Sublime und klickt in der Menüleiste oben auf "View" >> "Show Console". 
 
@@ -23,3 +23,22 @@ Installiert das Paket "Whitespace". In den Einstellungen fügt ihr die folgenden
 "ignore_whitespace_only_lines": false,
 "ignore_whitespace_on_current_line": true
 ```
+
+## Extra-Vorbereitung für die Rust Gruppe
+Leider ist Rust noch recht neu, sodass standardmäßig kein Syntax-Highlighting für die Sprache in Sublime enthalten ist. Um gut in Rust programmieren zu können, helfen die folgenden Pakete:
+
+#### `Rust`
+Installiert das Paket `Rust`. Wenn ihr jetzt `.rs` Dateien öffnet, sollte der Code ordentlich gehighlighted werden.
+
+#### `TOML`
+Zwar nicht ganz so wichtig, aber das Paket `TOML` gibt euch Syntax-Highlighting für `.toml` Dateien.
+
+#### `RustAutoComplete`
+...
+
+## Extra-Vorbereitung für Ruby Gruppen
+...
+
+
+# Shortcut Cheat Sheet
+...
