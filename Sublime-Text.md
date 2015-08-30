@@ -24,6 +24,13 @@ Installiert das Paket "Whitespace". In den Einstellungen fügt ihr die folgenden
 "ignore_whitespace_on_current_line": true
 ```
 
+#### Konfiguration
+Über "Preferences" >> "Color Scheme" kann ein Farbschema ausgewählt werden. Wir empfehlen "Solarized Dark", man kann aber auch beim Standard bleiben.
+
+Mit der Zeile `"auto_complete_commit_on_tab": true` aktiviert man, dass man Autovervollständigungs-Vorschläge nicht per Enter, sondern per Tab übernimmt. Hier mag Enter erst natürlich vorkommen, Tab ist aber eigentlich besser, da man mit Enter auch in eine neue Zeile springen könnte. Falls ihr nicht schon total an Enter in einer anderen IDE/Editor gewöhnt seid, fügt diese Zeile in eure Einstellungen ein.
+
+Mit der Zeile `"rulers": [80]` kann man einen seichten vertikalen Strich nach 80 Zeichen anzeigen lassen. Da viele professionelle Programmierer ein Zeichenlimit pro Zeile nutzen (und es auch tatsächlich Vorteile hat), hilft diese Einstellung dabei, das Limit einzuhalten. Die Rust Gruppe nutzt wohl ein Zeichenlimit von 80.
+
 ## Extra-Vorbereitung für die Rust Gruppe
 Leider ist Rust noch recht neu, sodass standardmäßig kein Syntax-Highlighting für die Sprache in Sublime enthalten ist. Um gut in Rust programmieren zu können, helfen die folgenden Pakete:
 
