@@ -2,6 +2,7 @@
 
 #### Einführungen:
 - [[Git-&-GitHub-Tutorial]]
+- [[Rust Übungen]]
 
 #### Quick References und Tutorials:
 - [[Sublime Text]]
