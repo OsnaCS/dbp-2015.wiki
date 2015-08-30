@@ -72,7 +72,7 @@ $ git clone git@github.com:WilliWacker/projektname.git
 ```
 Nach kurzer Zeit ist jetzt ein Ordner `projektname` entstanden, in dem sich schon die Dateien aus eurem Repository befinden sollten.
 
-Nun müssen wir noch das Original Repository als `remote` hinzufügen. Ein `remote` in git ist quasi eine Quelle/ein Server, von dem man Updates erhalten (pull) und schieben (push) kann. Ein Remote besteht vereinfacht gesagt aus einem Namen und einer URL. Wir brauchen zwei Remotes:
+Nun müssen wir noch das Original Repository als `remote` hinzufügen. Ein Remote besteht vereinfacht gesagt aus einem Namen und einer URL. Wir brauchen zwei Remotes:
 - `origin`: Euer Fork auf GitHub
 - `upstream`: Das originale Repository auf Github
 
@@ -85,7 +85,7 @@ Danach sollte der Befehl `git remote` die beiden korrekten Remotes anzeigen und 
 
 ## 5. Test Pull Request erstellen
 Zuletzt testen wir mal den Standard-Workflow für die nächsten Wochen. Dazu sollt ihr Folgendes tun:
-- Wechselt in den `dev` branch (dort oder in einem feature-branch werdet ihr hauptsächlich arbeiten -- niemals auf `master`!)
+- Wechselt in den `dev` branch (dort oder in einem feature-branch werdet ihr hauptsächlich arbeiten -- kommt aber auch auf eure Gruppe an)
 - Legt dort eine Datei an, die nach eurem Nachnamen benannt ist
 - Fügt diese Datei hinzu
 - Erstellt einen Commit
