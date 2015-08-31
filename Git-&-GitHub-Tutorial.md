@@ -69,6 +69,7 @@ Arbeitet bitte nur im `/local` Verzeichnis und nicht in eurem Heimatsverzeichnis
 ``` bash
 $ cd /local
 $ git clone git@github.com:WilliWacker/projektname.git
+$ cd projectname
 ```
 Nach kurzer Zeit ist jetzt ein Ordner `projektname` entstanden, in dem sich schon die Dateien aus eurem Repository befinden sollten.
 
@@ -85,7 +86,7 @@ Danach sollte der Befehl `git remote` die beiden korrekten Remotes anzeigen und 
 
 ## 5. Test Pull Request erstellen
 Zuletzt testen wir mal den Standard-Workflow für die nächsten Wochen. Dazu sollt ihr Folgendes tun:
-- Wechselt in den `dev` branch (dort oder in einem feature-branch werdet ihr hauptsächlich arbeiten -- kommt aber auch auf eure Gruppe an)
+- Für Rust Gruppe: Wechselt in den `dev` branch (dort oder in einem feature-branch werdet ihr hauptsächlich arbeiten -- kommt aber auch auf eure Gruppe an). Alle anderen: Bleibt auf Master (= tut nix)!
 - Legt dort eine Datei an, die nach eurem Nachnamen benannt ist
 - Fügt diese Datei hinzu
 - Erstellt einen Commit
