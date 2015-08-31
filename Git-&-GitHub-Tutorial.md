@@ -1,3 +1,8 @@
+**Hinweis:** Standardmäßig ist `vi` als Editor für Commit Nachrichten eingerichtet. Wenn ihr, wie in der Präsentation, nano haben wollt, führt Folgendes aus:
+```
+git config --global core.editor "nano"
+```
+
 ## 1. GitHub Account erstellen
 Erstellt euch einen GitHub Account (oben rechts auf "Sign up"). Nutzt am besten eure Uni-Email Adresse, da ihr so später einfacher ein Angebot nur für Studenten in Anspruch nehmen könnt. Falls ihr schon ein Github Account habt, könnt ihr auch das nutzen.
 
