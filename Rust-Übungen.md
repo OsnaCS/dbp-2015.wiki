@@ -34,3 +34,15 @@ Alle Zahlen in der Liste sind jetzt Primzahlen
 Überlegt euch, welche Datenstruktur ihr verwenden solltet, und implementiert diesen Algorithmus für den Bereich 2 bis 100.
 
 **Sonderaufgabe**: Ihr wollt jetzt für alle Nicht-Primzahlen den kleinsten Teiler speichern, sodass er sehr schnell abrufbar ist. Was speichert ihr jetzt in der Datenstruktur? Verändert den Algorithmus.
+
+## Aufgabe 5 (More Rust):
+Schreibt eine Funktion, welche zwei Parameter eines "beliebigen" Types nimmt und dann die Summe UND das Produkt zurück gibt.
+
+## Aufgabe 6 (More Rust, schwieriger):
+Erstellt einen Typen, der das Trait `Iterator` aus der Standardbibliothek imlpementiert. Euer Typ soll ein Iterator über die Zahlen der Fibonacci Reihe sein. Also bei diesem Code:
+```
+for i in YourType::new().take(20) {
+    println!("{}", i);
+}
+```
+...sollen die ersten 20 Fibonacci Zahlen ausgegeben werden.
