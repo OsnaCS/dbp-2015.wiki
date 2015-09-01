@@ -47,5 +47,5 @@ for i in YourType::new().take(20) {
 ```
 ...sollen die ersten 20 Fibonacci Zahlen ausgegeben werden.
 
-## Aufgabe 6 (More Rust, schwieriger):
+## Aufgabe 7 (More Rust, schwieriger):
 Erstellt einen Typen, `Swagger`, der einen anderen Typen, der `Display` implementiert, in sich speichert. Euer Typ soll selber `Display` implementieren: Wenn er ausgegeben wird, soll er erst "#swag", dann die Ausgabe des in sich gespeicherten Objektes und dann "#yolo" ausgeben.
