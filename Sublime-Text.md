@@ -31,6 +31,14 @@ Mit der Zeile `"auto_complete_commit_on_tab": true` aktiviert man, dass man Auto
 
 Mit der Zeile `"rulers": [80]` kann man einen seichten vertikalen Strich nach 80 Zeichen anzeigen lassen. Da viele professionelle Programmierer ein Zeichenlimit pro Zeile nutzen (und es auch tatsächlich Vorteile hat), hilft diese Einstellung dabei, das Limit einzuhalten. Die Rust Gruppe nutzt wohl ein Zeichenlimit von 80.
 
+#### Kommentieren aktivieren
+Ein nützliches Shortcut muss man leider erst aktivieren: Das Auskommentieren (und wieder ein Kommentieren) von markierten Zeilen. 
+Öffnet dazu `Preferences >> Key Bindings - User` und kopiert diese Zeile zwischen die eckigen Klammern:
+
+    `{ "keys": ["ctrl+shift+7"], "command": "toggle_comment", "args": { "block": false } }`
+
+Falls in der Datei schon weitere Zeilen standen, muss natürlich an entsprechender Stelle ein Komma hinzugefügt werden. Jetzt könnt ihr strg+shift+7 drücken und Sublime wird alle Zeilen, die markiert sind, aus oder ein-kommentieren. Falls ihr nichts markiert habt, wird nur die Zeile aus/ein-kommentiert, in der sich euer Cursor befindet.
+
 ## Extra-Vorbereitung für die Rust Gruppe
 Leider ist Rust noch recht neu, sodass standardmäßig kein Syntax-Highlighting für die Sprache in Sublime enthalten ist. Um gut in Rust programmieren zu können, helfen die folgenden Pakete:
 
